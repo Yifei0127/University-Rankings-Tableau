@@ -2,7 +2,11 @@
 
 As a Northeastern graduate, I wanted to see how my university compared with U.S. institutions that started at a similar size. Across the 2020–2026 Times Higher Education (THE) editions, Northeastern added **10,048 student FTE**. Only Georgia Tech grew faster in percentage terms among 31 peers.
 
-[View the chart](https://yifei0127.github.io/#campus) · [Inspect the sensitivity results](sensitivity.csv) · [Original course dashboard](dashboard.png)
+[View the chart](https://yifei0127.github.io/#campus) · [Download Tableau workbook](https://github.com/Yifei0127/University-Rankings-Tableau/raw/main/Campus_Growth.twbx) · [Inspect the sensitivity results](sensitivity.csv) · [Original course dashboard](dashboard.png)
+
+![Enrollment growth and international share change by edition](enrollment.svg)
+
+*Static redraw of the first Tableau dashboard using its default data. The workbook also includes peer and staffing views.*
 
 ## What changed?
 
@@ -15,6 +19,8 @@ As a Northeastern graduate, I wanted to see how my university compared with U.S.
 If reporting coverage stayed consistent, academic staffing grew more slowly than enrollment. A rising ratio can coexist with staff growth. It cannot establish a shortage, larger classes or a decline in teaching quality.
 
 **Check the break first.** The 2024 to 2025 editions alone account for 4,960 of the 10,048 additional FTE (49.4%). Even before that jump, Northeastern had grown 13.76% since the 2020 edition, versus 1.04% among the 30 matched peers reporting in 2024. A planning team should reconcile campus coverage, reference periods and student and staff FTE definitions across those editions before using the trend for staffing forecasts.
+
+**University cross-check.** THE generally uses academic years 2021 and 2022 for these editions. Northeastern’s [fall 2021](https://facts.northeastern.edu/2021/) and [fall 2022](https://facts.northeastern.edu/2022/) tables show graduate headcount rising from 19,528 to 22,411 (+2,883), compared with +743 undergraduates. Within graduate enrollment, international headcount rose from 10,653 to 14,383 (+3,730), while other graduate headcount fell by 847. International graduate enrollment is a plausible contributor. The fall snapshots count people, whereas THE measures full-time equivalents. They cannot identify how much of the 4,960 FTE jump came from that group.
 
 **Where did the growth show up?** Multiplying enrollment by the rounded international share gives about 4,998 additional international FTE (29,623 × 40% − 19,575 × 35%). This estimate includes continuing students and cannot measure new admissions.
 
@@ -51,7 +57,7 @@ Rscript verify.R
 
 ### Tableau workbook
 
-[Campus_Growth.twbx](draft/Campus_Growth.twbx) contains the derived data and three dashboards covering enrollment, peer comparisons and staffing. The workbook was generated programmatically and tested in Tableau Desktop 2026.3. All three dashboards rendered. On **02 Peers**, switch the size band from 20 to 30 with Northeastern and 2020 selected. Median growth should change from 4.79% to 4.81% and the median ratio change from +0.10 to −0.30. Hover over marks for school names and values. To inspect the data without Tableau, unzip the package and open `Data/campus.csv`. Filter to one Focus, Base, Band and View before aggregating. Comparison has one row per school, Trend has one per series and edition, Summary compares two groups, and Mix splits estimated FTE change.
+[Campus_Growth.twbx](Campus_Growth.twbx) contains the derived data and three dashboards covering enrollment, peer comparisons and staffing. The workbook was generated programmatically. Desktop 2026.3 testing preceded a final adjustment to two legend text colors. All three dashboards rendered. On **02 Peers**, switch the size band from 20 to 30 with Northeastern and 2020 selected. Median growth should change from 4.79% to 4.81% and the median ratio change from +0.10 to −0.30. Hover over marks for school names and values. To inspect the data without Tableau, unzip the package and open `Data/campus.csv`. Filter to one Focus, Base, Band and View before aggregating. Comparison has one row per school, Trend has one per series and edition, Summary compares two groups, and Mix splits estimated FTE change.
 
 ## Project history
 
