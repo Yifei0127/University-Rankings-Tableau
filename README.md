@@ -49,12 +49,12 @@ Rscript verify.R
 2. [SQLite](cohort.sql) matches endpoints and ranks institutions. The Node script computes medians and writes `campus.csv` and the 12 Northeastern scenarios in [sensitivity.csv](sensitivity.csv).
 3. [Independent R checks](verify.R) reconstruct 72 combinations of six universities, three starting editions and four size bands. Each starting edition defines its own peer group.
 
-### Tableau working draft
+### Tableau workbook
 
-[Campus_Growth.twbx](draft/Campus_Growth.twbx) contains the derived data and three dashboards covering enrollment, peer comparisons and staffing. The package structure and underlying results have been checked. Rendering and parameter controls still need a Tableau Desktop test. To inspect the data without Tableau, unzip the package and open `Data/campus.csv`. Filter to one Focus, Base, Band and View before aggregating. Comparison has one row per school, Trend has one per series and edition, Summary compares two groups, and Mix splits estimated FTE change.
+[Campus_Growth.twbx](draft/Campus_Growth.twbx) contains the derived data and three dashboards covering enrollment, peer comparisons and staffing. The workbook was generated programmatically and tested in Tableau Desktop 2026.3. All three dashboards rendered. On **02 Peers**, switch the size band from 20 to 30 with Northeastern and 2020 selected. Median growth should change from 4.79% to 4.81% and the median ratio change from +0.10 to −0.30. Hover over marks for school names and values. To inspect the data without Tableau, unzip the package and open `Data/campus.csv`. Filter to one Focus, Base, Band and View before aggregating. Comparison has one row per school, Trend has one per series and edition, Summary compares two groups, and Mix splits estimated FTE change.
 
 ## Project history
 
-For our four-person ALY6070 project I designed the [Diversity & Campus Profile dashboard](dashboard.png), including the country staffing box plots and enrollment bands. The archived image shows the 2020 view. This portfolio extension revisits the question with a new U.S. peer analysis, AI-assisted code and a new workbook draft. The archived dashboard predates these results.
+For our four-person ALY6070 project I designed the [Diversity & Campus Profile dashboard](dashboard.png), including the country staffing box plots and enrollment bands. The archived image shows the 2020 view. This portfolio extension revisits the question with a new U.S. peer analysis, AI-assisted code and a new workbook. The archived dashboard predates these results.
 
 Yifei Huang · [Portfolio](https://yifei0127.github.io/#campus)
