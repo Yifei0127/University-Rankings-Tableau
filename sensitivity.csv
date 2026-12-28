@@ -1,0 +1,13 @@
+Focus,Base,Band,CountPeers,Faster,Growth,PeerGrowth,Shift,PeerShift,IntlChange,PeerIntl,Complete,CompleteMedian
+"Northeastern University, US",2020,15,21,1,51.3307791,4.2893853,1.9,0.1,5,0,20,4.539919
+"Northeastern University, US",2020,20,31,1,51.3307791,4.7904527,1.9,0.1,5,0,29,5.024658
+"Northeastern University, US",2020,25,37,1,51.3307791,4.8226385,1.9,0.1,5,0,35,5.024658
+"Northeastern University, US",2020,30,46,1,51.3307791,4.8065456,1.9,-0.3,5,0,44,4.9236483
+"Northeastern University, US",2022,15,24,0,41.6690579,0.0049409,1.7,0.25,4,0,22,0.0049409
+"Northeastern University, US",2022,20,30,0,41.6690579,-0.0261184,1.7,0.1,4,0,28,-0.0261184
+"Northeastern University, US",2022,25,44,0,41.6690579,1.5312043,1.7,0.25,4,0,41,1.6471608
+"Northeastern University, US",2022,30,56,0,41.6690579,2.0362774,1.7,0.1,4,0,53,2.425394
+"Northeastern University, US",2024,15,23,0,33.0234856,0.7635082,1.7,0.1,8,0,23,0.7635082
+"Northeastern University, US",2024,20,36,0,33.0234856,0.5279597,1.7,-0.1,8,0,36,0.5279597
+"Northeastern University, US",2024,25,46,0,33.0234856,0.7266588,1.7,-0.1,8,0,46,0.7266588
+"Northeastern University, US",2024,30,59,1,33.0234856,0.2436683,1.7,-0.2,8,0,59,0.2436683
